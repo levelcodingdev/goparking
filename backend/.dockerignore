@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+.git
+.agents
+.codex
+Dockerfile
+README.md
+migrate.tar.gz
+tmp/
+bin/
+coverage.out
